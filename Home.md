@@ -1,0 +1,2 @@
+Welcome to the cs320 wiki!
+I (Garett Loghry) may use this to reformat the README on the front page for better readability. Page may be deleted if not used, or too much time would be needed to upkeep the wiki.
